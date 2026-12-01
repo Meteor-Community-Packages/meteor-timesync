@@ -1,0 +1,3 @@
+# The test app is not part of the package. Without this, Meteor bundles
+# test-proxy/node_modules into the published build whenever it is installed.
+test-proxy/

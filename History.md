@@ -1,5 +1,9 @@
 ## vNEXT
 
+## v1.0.1
+
+- Fixed the published build bundling `test-proxy/node_modules`, which made 1.0.0 fail to install on Meteor 3.6.1 (#67).
+
 ## v1.0.0
 
 ** BREAKING **
