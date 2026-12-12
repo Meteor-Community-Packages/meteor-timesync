@@ -12,6 +12,6 @@
   },
   "devDependencies": {
     "chai": "^6.2.2",
-    "puppeteer": "^24.40.0"
+    "puppeteer": "^26.1.0"
   }
 }
